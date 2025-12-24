@@ -1,0 +1,51 @@
+{
+  "personal": {
+    "name": "TU NOMBRE",
+    "location": "Ciudad, Provincia, País",
+    "email": "tuemail@ejemplo.com",
+    "phone": "+34 000 000 000",
+    "about": "Escribe aquí una breve descripción sobre ti, tus intereses profesionales, tus objetivos de carrera y qué te motiva en tu campo de trabajo. Este es el espacio para destacar tu propuesta de valor única."
+  },
+  "experience": [
+    {
+      "company": "Empresa Ejemplo S.L.",
+      "position": "Puesto de trabajo",
+      "period": "Mes/Año - Mes/Año",
+      "tasks": [
+        "Describe aquí las responsabilidades y logros principales.",
+        "Añade tareas específicas que realizaste.",
+        "Menciona proyectos destacados o resultados medibles."
+      ]
+    },
+    {
+      "company": "Otra Empresa",
+      "position": "Otro puesto",
+      "period": "Mes/Año - Mes/Año",
+      "tasks": [
+        "Segunda experiencia laboral.",
+        "Responsabilidades del puesto."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Título Académico",
+      "institution": "Nombre de la Institución",
+      "location": "Ciudad, Provincia",
+      "period": "Año - Año"
+    },
+    {
+      "degree": "Otro Título o Certificación",
+      "institution": "Institución Educativa",
+      "location": "Ciudad, Provincia",
+      "period": "Año - Año"
+    }
+  ],
+  "skills": [
+    "Idiomas: Español (nativo), Inglés (nivel)",
+    "Tecnologías y herramientas relevantes",
+    "Habilidades técnicas específicas",
+    "Certificaciones profesionales",
+    "Otras competencias destacadas"
+  ]
+}
