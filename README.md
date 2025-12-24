@@ -1,7 +1,7 @@
 
 <h1> <p align="center"> EzGen </p></h1>
 <p align="justify">
-Dado la escasez de buenos generadores de CV en formato Oxford o dada la ausencia plantillas decentes gratuitas, he optado por crear mi propio generador de CV con dicho formato para ayudar a que la gente a crear el suyo de manera sencilla y elegante.
+Dado la escasez de buenos generadores de CV en formato Oxford o dada la ausencia plantillas decentes gratuitas, he optado por crear mi propio generador de CV con dicho formato y ayudar a que la gente a crear el suyo de manera sencilla y elegante.
 </p>
 ## Estructura del proyecto
 
