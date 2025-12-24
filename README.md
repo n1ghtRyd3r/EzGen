@@ -3,6 +3,7 @@
 <p align="justify">
 Dado la escasez de buenos generadores de CV en formato Oxford o dada la ausencia plantillas decentes gratuitas, he optado por crear mi propio generador de CV con dicho formato y ayudar a que la gente a crear el suyo de manera sencilla y elegante.
 </p>
+
 ## Estructura del proyecto
 
 ```text
@@ -12,27 +13,29 @@ Dado la escasez de buenos generadores de CV en formato Oxford o dada la ausencia
 └── EzGen.html           // Generador de CV
 ```
 
-### Offline
+## Porqué EzGen?
+
+### - Offline
 Todo ocurre entre el navegador y tú.
 
-### Exportable
+### - Exportable
 Una vez finalizada la creación del CV, puedes guardarlo en formato JSON para poder modificarlo en un futuro o imprimir directamente en PDF. 
 
-### Portable
+### - Portable
 Es un archivo html sin necesidad de implementar dependencias externas pudiendo ejecutarse en cualquier navegador o dispositivo.
 
-### Modificable
+### - Modificable
 Puedes editar el código a tu gusto para añadir funciones o modificar el esquema.
 
-### Estructura limpia
+### - Estructura limpia
 Basada en los resume templates de Oxford. 
 
-### Privada
+### - Privada
 Sin necesidad de registros en páginas web o tener que pagar para obtener el pdf.
 
 
 # Mejoras
-Si te gusta el proyecto y crees que podrías añadir mejoras, siéntete invitado a ayudar a la comunidad y crea una push request, estaré encantado de trabajar contigo.  
+Si te gusta el proyecto y crees que podrías añadir mejoras, siéntete invitado a ayudar a la comunidad, estaré encantado de trabajar contigo.  
 
 
 
