@@ -211,7 +211,7 @@
                                 {editMode ? (
                                     <textarea className="w-full border-2 border-blue-300 rounded p-3 min-h-32 text-gray-700" value={cvData.personal.about} onChange={(e) => setCvData({...cvData, personal: {...cvData.personal, about: e.target.value}})} />
                                 ) : (
-                                    <p className="text-gray-700 leading-relaxed">{cvData.personal.about}</p>
+                                    <p className="text-gray-700 leading-relaxed" align="justify">{cvData.personal.about}</p>
                                 )}
                                 </div>
                             </div>
